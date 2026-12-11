@@ -1,0 +1,20 @@
+<svg viewBox="0 0 70.7 70.8" version="1.1" xmlns="http://www.w3.org/2000/svg" id="Calque_1">
+  
+  <defs>
+    <style>
+      .st0 {
+        stroke-linecap: round;
+      }
+
+      .st0, .st1 {
+        fill: none;
+        stroke: #fff;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <path d="M19.5,27.4s16.4,16.3,21.2,42.4c3.3-16.2,11.3-25.1,11.3-25.1" class="st1"></path>
+  <path d="M31.6,50c-12.8,8.4-23-3-25.5-11-4.2-13.7-1.2-29.3-1.2-29.3,0,0,15.5,3.3,26.5,12.5,6.4,5.5,12.9,19.4.2,27.8" class="st0"></path>
+  <path d="M45.5,52.9c-6.7-6.8-1-14.5,3.6-17,7.9-4.3,17.8-4.3,17.8-4.3,0,0,0,9.9-4.4,17.7-2.6,4.6-10.3,10.3-17,3.5" class="st0"></path>
+</svg>

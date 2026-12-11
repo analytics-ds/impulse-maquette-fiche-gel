@@ -1,0 +1,77 @@
+@import url("../../../../fonts.googleapis.com/css2_dd8bf477.css");
+
+:root * {
+	--YotpoPrimaryColor: #1B232F;
+	--YotpoSecondaryColor: #1B232F;
+	--YotpoPrimaryFont:'Antonio', var(--YotpoFallbackFont);
+	--YotpoSecondaryFont:'Bricolage Grotesque', var(--YotpoFallbackFont);
+	--YotpoFallbackFont: sans-serif;
+	--YotpoLogoIconColor : var(--YotpoPrimaryColor);
+	--YotpoAvatarBackgroundColor: var(--YotpoSecondaryColor);
+	--YotpoVerifiedIconBackgroundColor: #1B232F;
+	--secondary-font-family: 'Bricolage Grotesque', var(--YotpoFallbackFont)!important;
+}
+[class*="yotpo-display-"][class*="yotpo-device-"][style] * .yotpo-read-more{font-family: var(--YotpoSecondaryFont) !important; font-size: 16px;
+}
+
+/*START OF YOTPO CUSTOMIZATION*/
+#yotpo-reviews-main-widget .yotpo-head {
+    display: flex !important;
+}
+
+#yotpo-reviews-main-widget .yotpo-layout-header-wrapper, 
+#yotpo-reviews-main-widget .yotpo-review-border-smooth {
+    display: flex !important;
+}
+
+#yotpo-reviews-main-widget .yotpo-reviewer {
+    flex-direction: row;
+    gap: unset;
+    margin: unset;
+}
+
+#yotpo-reviews-main-widget .yotpo-verified-image-icon img, 
+#yotpo-reviews-main-widget .yotpo-verified-image-icon svg {
+    width: unset;
+    height: unset;
+}
+
+#yotpo-reviews-main-widget .yotpo-verified-image-icon {
+    border-radius: unset;
+    height: unset;
+    width: unset;
+}
+
+#yotpo-reviews-main-widget .yotpo-reviewer-name {
+    text-align: start;
+    font-size: unset;
+    line-height: unset;
+    margin: unset;
+    width: unset;
+}
+
+#yotpo-reviews-main-widget .star-container svg {
+    width: unset;
+    height: unset;
+}
+
+#yotpo-reviews-main-widget .yotpo-review-title {
+    display: block;
+    line-height: 100%;
+}
+
+#yotpo-reviews-main-widget .yotpo-review-content {
+    font-size: unset;
+    line-height: unset;
+    margin-top: unset;
+    text-align: start;
+}
+
+#yotpo-reviews-main-widget.yotpo-device-mobile .yotpo-review-content {
+    font-size: 14px;
+}
+
+.yotpo-read-more {
+    line-height: 100% !important;
+}
+/*END OF YOTPO CUSTOMIZATION*/

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 22" height="22" width="24">
+<g id="gift">
+<g id="Group">
+<path stroke-linejoin="round" stroke-linecap="round" stroke="#1B232F" d="M12.3567 8.65234H12.3115V21.1505H12.3567V8.65234Z" id="Vector"></path>
+<path stroke-linejoin="round" stroke-linecap="round" stroke="#1B232F" d="M15.2705 13.6486L12.3342 8.65234L9.39782 13.6486H4.27051V21.1505H20.3978V13.6486H15.2705Z" id="Vector_2"></path>
+<path stroke-linejoin="round" stroke-linecap="round" stroke="#1B232F" d="M23.334 13.6486H15.2703L12.334 8.65234H20.3976L23.334 13.6486Z" id="Vector_3"></path>
+<path stroke-linejoin="round" stroke-linecap="round" stroke="#1B232F" d="M1.33398 13.6486H9.39764L12.334 8.65234H4.27033L1.33398 13.6486Z" id="Vector_4"></path>
+</g>
+<path stroke-linejoin="round" stroke-linecap="round" stroke="#1B232F" d="M15.9776 3.03509C15.9776 1.99296 15.1193 1.15039 14.0577 1.15039C13.2973 1.15039 12.6422 1.58646 12.3335 2.2073C12.0248 1.57907 11.3698 1.15039 10.6094 1.15039C9.54777 1.15039 8.68945 1.99296 8.68945 3.03509C8.68945 3.60419 8.94544 4.10678 9.34448 4.45415L11.942 6.83405C12.1604 7.03361 12.5067 7.03361 12.725 6.83405L15.3226 4.45415C15.7292 4.10678 15.9776 3.60419 15.9776 3.03509Z" id="Vector_5"></path>
+</g>
+</svg>

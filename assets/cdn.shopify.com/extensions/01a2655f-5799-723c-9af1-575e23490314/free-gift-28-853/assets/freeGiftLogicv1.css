@@ -1,0 +1,2612 @@
+:root{
+    --DEFAULT-BORDER-COLOR: #9EBADC;
+    --DEFAULT-BG-COLOR: #4B556C;
+    --BLACK-COLOR: #000000;
+    --WHITE-COLOR: #FFFFFF;
+}
+
+/* reusable css classes starts */
+
+.underline{
+    text-decoration: underline !important;
+}
+.no-underline{
+    text-decoration: none;
+}
+.no-underline > .underline{
+    text-decoration: underline !important;
+}
+.font-weight-medium{
+    font-weight: 600;
+}
+
+/* reusable css classes ends */
+
+
+
+.gfgFreeGiftMsgContainer {
+    display: grid;
+    grid-template-columns: 0.2fr 1fr;
+    grid-template-rows: 1fr;
+    font-size: 14px;
+    box-shadow: 0 2px 4px 0px rgba(0, 0, 0, 0.2), 0 2px 10px 0 rgba(0, 0, 0, 0.19);
+    grid-gap: 10px;
+    padding: 10px 8px;
+    border-radius: 4px;
+    line-height: normal !important;
+}
+
+.gfgFreeGiftMsgIcon {
+    width: 80px;
+    height: 80px;
+
+}
+
+
+.gfgProductPageWrapperV2 {
+    margin-bottom: 5px;
+    line-height: normal;
+}
+
+.cart__ctas {
+    display: grid !important;
+}
+
+.gfgVolDiscountContainer{
+    /* display: grid;
+    grid-gap: 10px; */
+}
+
+
+.gfgTitleDiv {
+    font-weight: bolder;
+    text-align: center;
+}
+
+.gfgGridBox {
+    padding: 24px 12px;
+    margin: 5px 0px;
+}
+
+.radioButton {
+    /* position: absolute!important; */
+    width: 20px;
+    height: 20px;
+    border: 1px solid #7069bc;
+    border-radius: 50px!important;
+    left: 20px!important;
+    top: 25px!important;
+    z-index: 1!important;
+}
+
+.gfgRadioSelection {
+    display: inline-flex;
+    /* background-color: rgb(255, 255, 255); */
+    position: relative;
+    height: 20px;
+    place-self: center;
+}
+
+.gfgRadioButton {
+    margin: 0px 10px;
+    /* background-color: rgb(0, 173, 181); */
+    transform: scale(1.5);
+}
+
+.gfgCostLabel {
+    font-weight: bolder;
+    margin: 0px 5px;
+}
+
+.gfgPricesDiv {
+    display: inline-flex;
+}
+
+.gfgFreeGiftMsgRow {
+    /* border: 0.5px solid black; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.gfgClaimButton {
+    width: fit-content;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.gfgFreeGiftMsgContainerForAccordion {
+    display: none;
+}
+.gfgFreeGiftMsgContainerForAccordion-Expanded{
+    display: block;
+    border-radius: 5px;
+    border: 2px solid var(--DEFAULT-BORDER-COLOR);
+    position: absolute;
+    z-index: 1000;
+    bottom: 75px;
+    width: 100%;
+}
+
+.gfgFreeGiftSelectDiv {
+    display: grid;
+    grid-gap: 10px;
+    /* grid-template-columns: 50px 1fr 50px; */
+    border: 2px solid var(--DEFAULT-BORDER-COLOR);
+    border-radius: 5px;
+    align-items: center;
+    padding: 10px;
+    line-height: 20px;
+    cursor: pointer;
+    min-height: 65px;
+    max-height: 70px;
+}
+
+.gfgFreeGiftSelectDiv .gfgFreeGiftMsgIcon{
+    display: grid;
+    place-items: center;
+    width: 50px;
+    height: 50px;
+}
+
+.gfgFreeGiftClaimButton {
+    color: white;
+    background-color: black;
+    border: none;
+    height: fit-content;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 15.2px;
+    line-height: 22.00px;
+    padding: 8px 16px;
+    align-self: center;
+    text-align: center;
+}
+
+.gfgFreeGiftOptionsContainerDiv {
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-gap: 20px;
+    padding: 15px 10px;
+    border-radius: 3px;
+    max-height: 300px;
+    overflow-y: auto;
+    background-color: var(--WHITE-COLOR);
+    --FREEGIFT-SCROLLBAR-THUMB-BG-COLOR: #00000052;
+}
+
+
+.gfgFreeGiftOptionsContainerDiv::-webkit-scrollbar {
+    width: 6px;
+}
+
+.gfgFreeGiftOptionsContainerDiv::-webkit-scrollbar-thumb {
+    background-color: #00000052;
+}
+
+
+.gfgFreeGiftOptionsContainerDivExpanded {
+    display: grid;
+    grid-row: auto;
+    /* position: absolute;
+    z-index: 5;
+    bottom: 0px;
+    left: 0px;
+    right: 0px; */
+    background-color: white;
+    /* border-radius: 5px; */
+    /* border: black solid 1px !important; */
+    /* border: black solid 1px; */
+    /* border-bottom: none !important; */
+    /* box-shadow: 0 0 4px rgba(0, 0, 0, 0.4); */
+    overflow: auto;
+    max-height: 500px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.gfgFreeGiftMsgIconImageElement {
+    /* .css("width", "40px").css("height", "40px") */
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.gfgFreeGiftMsgIconImageElementOfItem {
+    /* .css("width", "40px").css("height", "40px") */
+    border-radius: 5px;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border: 1px solid #0000002e;
+}
+
+.gfgFreeGiftDropDownButton {
+    /* background-color: rgba(0, 0, 0, 0); */
+    border: none;
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-color: rgba(0, 0, 0, 0);
+    justify-self: end;
+}
+
+.gfgFreeGiftDropDownButtonImageEle {
+    width: 32px;
+    height: 32px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    border: none;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.gfgFreeGiftDropDownButtonRotationClass {
+    transform: rotate(180deg);
+}
+
+.gfgFreeGiftMsgOptionRow {
+    display: grid;
+    /* padding: 10px; */
+    grid-template-columns: auto 8fr 1fr;
+    /* border-top: 1px solid rgba(169, 169, 169, 0.2); */
+    text-align: left;
+    /* align-items: center; */
+    grid-gap: 10PX;
+}
+
+.gfgFreeGiftMsgTitle {
+    font-weight: 700;
+    font-size: 14px;
+    text-align: left;
+    line-height: 16px;
+    color: var(--BLACK-COLOR);
+}
+
+.gfgFreeGiftMsgSubTitle {
+    font-weight: 600;
+    font-size: 12px;
+    text-align: left;
+    color: #777575;
+}
+
+.gfgFreeGiftMsgParentContainerForDropDown {
+    /* cursor: pointer; */
+    position: relative;
+}
+
+.gfgFreeGiftVariantSelect {
+    /* max-width: fit-content; */
+}
+
+.gfgFreeGiftMsgTextContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+}
+
+.gfgFreeGiftSelectDivExpanded {
+    /* border-top: none;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0; */
+}
+
+.gfgFreeGiftPill-container {
+    display: grid;
+    /* text-align: center; */
+    width: fit-content;
+    justify-content: center;
+}
+
+.gfgFreeGiftPill-segment {
+    border-radius: 5px;
+    /* padding: 1px 5px; */
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.gfgFreeGiftSingleOfferSelectDiv {
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 1fr 8fr 1fr;
+    border-radius: 5px;
+    /* align-items: center; */
+    padding: 10px;
+    /* box-shadow: 0 0 4px rgba(0, 0, 0, 0.4); */
+}
+
+.gfgSingleOffergiftContainerDiv {
+    border: 2px solid var(--DEFAULT-BORDER-COLOR);
+    border-radius: 5px;
+    /* box-shadow: 0 0 4px rgba(0, 0, 0, 0.4); */
+}
+
+.gfgFreeGiftToast {
+    grid-column: 1 / span 3;
+    font-size: 12px;
+    color: red;
+}
+
+.gfgFreeGiftMsgSubTitleNoteTextColor {
+    color: #ec8816;
+}
+
+.gfgFreeGiftInvalidProductClaimButton {
+    background-color: #e5e5e5;
+    color: white;
+    pointer-events: none;
+}
+
+.gfgFreeGiftValidProductInactiveClaimButton {
+    background-color: #e5e5e5;
+    color: white;
+}
+
+.gfgFreeGiftReadyToClaimButton {
+    background-color: black;
+    cursor: pointer;
+}
+
+.gfgFreeGiftActiveFreeGiftClaimButton {
+    background-color: white;
+    border: 1px solid var(--DEFAULT-BG-COLOR);
+    color: var(--DEFAULT-BG-COLOR);
+    cursor: pointer;
+}
+
+.gfgFreeGiftAvailableToUnClaim{
+  cursor: pointer;
+}
+
+.gfgCartPageWrapperV2 {
+    margin-bottom: 10px;
+}
+
+.gfgFreeGiftScrollbar-visible {
+    grid-column: 2 / 2;
+    text-align: center;
+    max-width: fit-content;
+}
+
+.gfgCartPageWrapperV2 .gfgSingleOffergiftContainerDiv {
+    width: auto;
+    max-width: 400px;
+}
+
+
+
+.gftFreeGiftWrapper {
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-gap: 15px;
+}
+
+.gfgCartPageWrapperV2 .gftFreeGiftWrapper {
+    /* display: grid;
+    justify-items: end; */
+}
+
+.gfgBulkDiscountWidgetHTML {
+    display: grid;
+    grid-gap: 10px;
+}
+
+.gfgBulkDiscountSingleWidgetHTML {
+    position: relative;
+    border: 3px solid var(--DEFAULT-BG-COLOR);
+    border-radius: 5px;
+    text-align: center;
+    background-color: var(--WHITE-COLOR);
+    text-align: center;
+    color: var(--BLACK-COLOR);
+}
+
+.gfgBulkDiscountSingleWidgetTitle{
+    padding: 2.5rem 2.5rem 2rem 2.5rem;
+    line-height: 20px;
+    font-size: 15px;
+}
+
+.gfgBulkDiscountSingleWidgetSubTitle{
+    border-top: 2px solid var(--DEFAULT-BG-COLOR);
+    padding: 4px 0;
+    font-size: 13px;
+}
+
+.gfgBulkDiscountSingleWidgetWrapper {
+    /* display: grid;
+    grid-template-columns: auto auto;
+    gap: 5px; */
+}
+
+
+
+.gfgFreeGiftOutOfStock{
+    /* color: red;
+    font-size: 12px;
+    font-weight: 600; */
+    /* display:none; */
+    /* background-color: tan; */
+    opacity: 0.5;
+}
+
+.gfgFreeGiftMsgSubTitleOutOfStock{
+    font-style: italic;
+}
+
+.gfgFreeGiftOutOfStock .gfgFreeGiftVariantSelect {
+    display:none;
+}
+
+/* Style for the dropdown */
+.gfgFreeGiftVariantSelect {
+    font-size: 12px;
+    /* Adjust as per your preference */
+    padding: 5px;
+    width: 60%;
+    border: 1px solid #ccc;
+    /* Adjust the color as needed */
+    border-radius: 5px;
+    /* Rounded corners */
+    appearance: none;
+    
+    /* Removes the default appearance of select on some browsers */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: #fff;
+    /* Adjust the color as needed */
+    background-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 10 6" fill="%23ccc" xmlns="http://www.w3.org/2000/svg"><path d="M0 1l5 5 5-5z"/></svg>');
+    /* SVG of a basic dropdown arrow */
+    background-repeat: no-repeat;
+    background-position: 95% center;
+    /* Position the arrow to the right */
+    background-size: 10px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    padding-right: 20px;
+    /* min-width: -webkit-fill-available; */
+    /* Size of the arrow */
+}
+
+/* Style for the options */
+.gfgFreeGiftVariantOption {
+    font-size: 12px;
+    /* Adjust as per your preference */
+    padding: 10px;
+}
+
+/* On some browsers, you might need to style the option hover and selected states separately */
+.gfgFreeGiftVariantOption:hover {
+    background-color: #f5f5f5;
+    /* Adjust the color as needed */
+}
+
+.gfgFreeGiftVariantOption:checked,
+.gfgFreeGiftVariantOption:selected {
+    background-color: #eee;
+    /* Adjust the color as needed */
+}
+
+.gfgFreeGiftOutOfStock .gfgFreeGiftClaimButton{
+    display: none;
+}
+
+.gfgBogoWrapper:not(:empty){
+    margin-top: 20px;
+}
+
+.gfgBogoTitleContainer{
+    display: grid;
+    place-items: center;
+    background-color: #2C2A41;
+    color: white;
+    padding: 20px 0px;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 8px 8px 0px 0px;
+}
+
+.gfgBuyProductHeader{
+    display: grid;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+.gfgProductImage{
+    height: 50px;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: contain;
+}
+
+.gfgBogoFeatureCreateCapsuleContent{
+    object-fit: contain;
+    height: 80%;
+}
+
+.gfgBogoFeatureCreateCapsuleContentContainer{
+    display: grid;
+    place-items: center;
+    padding: 5px;
+}
+
+.gfgBogoDivider hr{
+    margin: 0px;
+}
+
+.gfgCustomerGetsProductTitleContainer{
+    display: grid;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.gfgBuyProductDetailSectionContainer{
+    font-size: 12px;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-gap: 5px;
+}
+
+.gfgBuyProductCardContainer{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding: 20px 10px;
+    place-items: center;
+    grid-gap: 15px;
+}
+.gfgProductImageContainer{
+    display: grid;
+    /* justify-content: center; */
+    /* align-items: center; */
+    place-items: center;
+    overflow: hidden;
+    height: 100%;
+    width: 100%;
+    border-radius: 8px;
+}
+
+.gfgBuyProductPriceContainer{
+    display: flex;
+    gap: 10px;
+}
+
+.gfgCustomerGetsProductContent{
+    display: grid;
+    grid-template-rows: 1fr 2fr;
+    grid-gap: 5px;
+    font-size: 12px;
+}
+
+.gfgBuyProductPriceContainerForCustomerGets{
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-gap: 5px;
+}
+
+.gfgRenderCustomerGetsProductCardPrepareUI{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding: 20px 10px;
+    font-size: 15px;
+    grid-gap: 15px;
+}
+
+.gfgBuyProductAddToCartButton{    
+    display: grid;
+    place-items: center;
+    width: 60px;
+    background-color: black;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+.gfgBuyProductTextPillContainer{
+    padding: 0px 18px;
+    border-radius: 500px;
+    background-color: #A3DAFF;
+    color: #134791;
+    font-size: 12px;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    height: 18px;
+    display: grid;
+    align-self: center;
+}
+
+.gfgBogoFeatureCreateLine{
+    position: relative;
+    width: 100%;
+    height: 0.5px;
+    background-color: #CDCDCD; /* Line color */
+    margin: 15px 0;
+}
+
+.gfgBogoFeatureCreateCapsule{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 0px 25px;
+    border-radius: 20px;
+    background-color: #2C2A41;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    display: grid;
+    place-items: center;
+}
+.gfgBogoContainer{
+    border: 1px solid #CDCDCD;
+    border-radius: 8px;
+}
+
+.gfgNotificationInactive{
+    display: none;
+}
+
+.gfgButtonActionsContainer{
+    padding: 20px 20px;
+    border-top: 1px solid #CDCDCD;
+    display: grid;
+    place-items: center;
+}
+
+.gfgBogoActionButton{
+    display: grid;
+    place-items: center;
+    padding: 14px;
+    width: 100%;
+    background-color: #2C2A41;
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.invalidActionButton{
+    background-color: #D4D2E2;
+    pointer-events: none;
+}
+
+.gfgBuyProductPriceContainerBoxDiscountedPrice{
+    display: grid;
+    font-weight: bold;
+    font-size: 16px;
+    align-self: center;
+}
+
+.gfgBuyProductPriceContainerBox{
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.gfgBuyProductPriceContainerBoxOriginalPriceStriked{
+    text-decoration: line-through;
+    align-self: baseline; 
+    font-size: 12px;
+}
+
+.gfgBuyProductPriceContainerBoxOriginalPrice.gfgBuyProductPriceContainerBoxOriginalPriceStriked{
+    display: grid;
+    align-self: center;
+}
+
+.gfgBogoRedTextClass{
+    color: red;
+}
+
+.gfgBuyProductVariantSelect, .gfgBuyProductVariantSelectForCustomerGets{
+    margin: 0px 0px 10px 0px;
+    font-size: 12px;
+    /* Adjust as per your preference */
+    padding: 5px;
+    border: 1px solid #ccc;
+    /* Adjust the color as needed */
+    border-radius: 5px;
+    /* Rounded corners */
+    appearance: none;
+    
+    /* Removes the default appearance of select on some browsers */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: #fff;
+    /* Adjust the color as needed */
+    background-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 10 6" fill="%23ccc" xmlns="http://www.w3.org/2000/svg"><path d="M0 1l5 5 5-5z"/></svg>');
+    /* SVG of a basic dropdown arrow */
+    background-repeat: no-repeat;
+    background-position: 95% center;
+    /* Position the arrow to the right */
+    background-size: 10px;
+    width: 75%;
+}
+
+.gfgVariantContainerHidden{
+    display: none;
+}
+
+.gfgBogoNotificationMessageContainer{
+    display: grid;
+    place-items: center;
+    position: relative;
+    z-index: 1000;
+    padding: 15px;
+    background-color: white;
+    width: 100%;
+    border-top: 0px;
+    border-radius: 8px;
+}
+
+.gfgCountDiscount{
+    .gfgRadioSelection .radioButton {
+        display: none;
+      }
+      
+      
+      .gfgRadioSelectionLabel {
+        color: #666;
+        font-weight: normal;
+        position: relative;
+        padding-left: 30px; /* Adjust as needed */
+        cursor: pointer;
+      }
+
+      .gfgRadioSelectionLabel:before {
+        content: " ";
+        display: inline-block;
+        position: absolute;
+        top: 1px;
+        left: 1px;
+        width: 20px;
+        height: 20px;
+        border-radius: 20px;
+        border: 2px solid var(--voldisc-prod-widget-border-color,var(--DEFAULT-BORDER-COLOR));
+        background-color: transparent;
+    }
+
+    .gfgGridBoxSelected .gfgRadioSelectionLabel:before {
+        border: 2px solid var(--voldisc-prod-widget-selected-radio-box-border-color,var(--DEFAULT-BG-COLOR));
+    }
+      
+      .gfgRadioSelection .radioButton:checked + .gfgRadioSelectionLabel:after {
+        border-radius: 11px;
+        width: 12px;
+        height: 12px;
+        position: absolute;
+        top: 5px;
+        left: 5px; /* Adjusted this to center the circle */
+        content: " ";
+        display: block;
+        background-color: var(--voldisc-prod-widget-selected-radio-box-border-color,var(--DEFAULT-BG-COLOR));
+      }
+
+    
+    .gfgGridBox {
+        display: grid;
+        position: relative;
+        /* padding: 0 6px; */
+        border: 1px solid var(--voldisc-prod-widget-border-color,var(--DEFAULT-BORDER-COLOR));
+
+        margin: 10px 0 0;
+        width: 100%;
+        grid-template-columns: 30px 1fr;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+    
+    .gfgGridBoxSelected {
+        border: 2px solid var(--voldisc-prod-widget-selected-radio-box-border-color,var(--DEFAULT-BG-COLOR)) !important;
+    }
+    
+    .gfgHide{
+        display: none;
+    }
+    
+    .gfgCompareAtPrice {
+        text-decoration: line-through;
+        color: #999;
+        align-self: center;
+        font-size: 12px;
+    }
+    
+    .gfgPricesDiv {
+        display: grid;
+        justify-content: end;   
+        grid-template-columns: auto auto;
+    }
+    
+    
+    .gfgCostLabel {
+        font-weight: bolder;
+        margin: 0px 5px;
+        align-self: center  ;
+        font-size: 16px;
+    }
+    
+    .gfgLabelAndPriceDiv {
+        padding-left: 5px;
+        display: grid;
+        grid-template-columns: 1.5fr 1fr;
+        grid-gap: 10px;
+    }
+    
+    
+    @media only screen and (max-width: 600px) {
+        .gfgFreeGiftClaimButton {
+            grid-column: 2 / 2;
+            text-align: center;
+        }
+    
+        .gfgSingleOffergiftContainerDiv {
+            width: 100%;
+        }
+        .gfgGridBox {
+            display: grid;
+            position: relative;
+            /* padding: 0 6px; */
+            margin: 10px 0 0;
+            /* grid-gap:10px; */
+            width: 100%;
+            grid-template-columns: 30px 1fr;
+        }
+        .gfgPricesDiv {
+            grid-template-columns: 1fr;
+            grid-template-columns: min-content min-content;
+            grid-gap: 10px;
+            justify-content: start;
+        }
+        .gfgGridBox{
+            padding: 10px;
+        }
+        .gfgCompareAtPrice { order: 2; }
+        .gfgCostLabel { 
+            order: 1;
+            margin: 0px;
+         }
+         .gfgLabelAndPriceDiv {
+            /* padding-left: 30px; */
+            display: grid;
+            grid-template-columns: 1fr;
+        }
+        
+    }
+}
+
+ .gfgDisabled{
+    opacity: 0.5;
+    pointer-events: none;
+ }
+
+ .gfgLoadingSpinner{
+    pointer-events: none;
+    opacity: 0.5;
+ }
+
+ .gfgVolDiscountWrapper:not(:empty) {
+    margin-top: 10px;
+}
+
+/* .gfgPoweredByLabelBlock{
+    display: grid;
+    background: #4d4b4b;
+    width: max-content;
+    justify-self: end;
+}
+.gfgPoweredAnchorTag{
+    color: white;
+    text-decoration: none;
+} */
+
+.gfgCartPageWrapperV2  .gfgFreeGiftSingleOfferSelectDiv {
+    max-width:100% !important;
+ }
+
+ .prevNextButtonContainer{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    border-top: 1px solid #dedede;
+    padding: 15px 10px;
+    background-color: #ffffff;
+ }
+
+ .prevButton, .nextButton{
+    /* padding: 10px 0; */
+    border-radius: 5px;
+    color: black;
+    background-color: #dedede;
+    font-weight: 600;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    /* font-size: 1.5rem; */
+    /* width: 105px; */
+    font-size: 0;
+    padding: 2px;
+    width: unset;
+ }
+
+ .prevButton .chevronIcon{
+    display: flex;
+ }
+
+ .nextButton .chevronIcon{
+    transform: rotate(180deg);
+    display: flex;
+ }
+
+ .prevButton:disabled, .nextButton:disabled{
+    opacity: 0.5;
+    pointer-events: none;
+ }
+
+
+
+/* starts ------> volume discount product page widget simple ribbon badge(template 1 of Most popular tag feature)  <------ */
+ 
+.gfgTemplateSimpleRibbonBadge{
+    position: absolute;
+    top: -7px;
+    right: 12px;
+}
+.gfgSimpleRibbonBadge{
+    color: var(--WHITE-COLOR);
+    font-style: normal;
+    white-space: nowrap;
+    text-align: right;
+    font-weight: 600;
+    font-size: 11px;
+    line-height: normal;
+    padding: 8px 12px;
+    background-color: var(--DEFAULT-BG-COLOR);
+    border-radius: 0px 0px 7px 7px;
+}
+
+.gfgSimpleRibbonBadge::before{
+    content: "";
+    position: absolute;
+    border-style: solid;
+    border-width: 3.5px;
+    border-radius: 8px 0 0 0;
+    border-color: #312f2fde;
+    top: 0px;
+    left: -6px;
+    filter: brightness(0.8);
+}
+.gfgSimpleRibbonBadge::after{
+    content: "";
+    position: absolute;
+    border-style: solid;
+    border-width: 3.5px;
+    border-radius: 0 8px  0 0;
+    border-color: #312f2fde;
+    top: 0px;
+    right: -6.2px;
+    filter: brightness(0.8);
+}
+
+/* END ------> volume discount product page widget simple ribbon badge(template 1 of Most popular tag feature)  <------ END */
+
+.gfgVolDiscountNoteDiv{
+    color: #000000;
+    font-weight: normal;
+    font-size: 1rem;
+    padding-bottom: 2px;
+}
+
+
+.gfgFixedTotalDiscount .gfgRadioSelection{
+    display: none;
+}
+
+
+.gfgShippingDiscountWidgetParentContainer{
+    display:grid;
+    grid-template-columns: 0.5fr 1.5fr;
+    column-gap: 5px;
+    align-items: center;
+    margin:16px 0;
+    border-radius: 5px;
+    border: 2px solid #000;
+    -webkit-box-shadow: 0 2px 4px rgba(0, 0, 0, .2);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .2);
+    padding:12px;
+}
+
+.gfgShippingDiscountWidgetLeftInnerContainer{
+    height: 64px;
+    width: 64px;
+}
+
+.gfgShippingDiscountWidgetLeftInnerContainer .gfgShippingDiscountWidgetIconImage{
+    width: 100%;
+    height:100%;
+    object-fit: contain;
+} 
+
+.gfgShippingDiscountWidgetRightInnerContainer{
+    display:grid;
+    row-gap: 10px;
+}
+
+.gfgShippingDiscountWidgetRightInnerContainer .gfgShippingDiscountWidgetText{
+    font-weight: bold;
+    font-size: 14px;
+    line-height: normal;
+    text-align: left;
+}
+
+.gfgShippingDiscountWidgetRightInnerContainer .gfgShippingDiscountBar{
+    width: 100%;
+    height: 8px;
+    background-color: #e2e2e2;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.gfgShippingDiscountWidgetRightInnerContainer .gfgShippingDiscountInnerBarFillProgress{
+    display: block;
+    width: 50%;
+    height:100%;
+    background-color: #D10000;
+    border-radius: 12px;
+} 
+
+.gfgShippingDiscountWidgetRightInnerContainer .gfgShippingDiscountInnerBarFillSuccess{
+    display: block;
+    width: 50%;
+    height:100%;
+    background-color: #008000;
+    border-radius: 12px;
+} 
+
+
+.gfgFreeGiftWidgetTitleBar{
+    width: 100%;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.4rem;
+    font-weight: bold;
+    background-color: var(--DEFAULT-BG-COLOR);
+    padding: 12px 0;
+    color: white;
+    text-align: center;
+}
+
+.gfgFreeGiftMsgPillBox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border-radius: 20px;
+    padding: 0.2rem 1rem;
+    background-color: var(--DEFAULT-BG-COLOR);
+    width: fit-content;
+    height: fit-content;
+    padding:5px 8px;
+}
+
+.gfgFreeGiftPillIcon{
+    width: 10px;
+    height: 10px;
+    object-fit: contain;
+}
+
+
+
+.titleDiv{
+    background-color: var(--DEFAULT-BG-COLOR);
+    color: #ffffff;
+    padding: 11px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.6rem;
+}
+
+.gfgBulkDiscountSingleWidgetPill{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    position: absolute;
+    top: -10px;
+    left: 25px;
+    border-radius: 20px;
+    padding: 0.3rem 1rem;
+    background-color: var(--DEFAULT-BG-COLOR);
+    width: fit-content;
+    height: fit-content;
+    color: var(--WHITE-COLOR);
+    font-weight: bold;
+    font-size: 1rem;
+}
+.gfgBulkDiscountSingleWidgetPillIcon{
+    width: 12px;
+    height: 12px;
+    object-fit: contain;
+}
+
+
+.gfgBogoAdditionalNote{
+    font-size: 14px;
+    color: #3c3c3c;
+    font-weight: 500;
+    padding-top: 8px;
+}
+
+/*******************************************SHIPPING DISCOUNT -> start ****************************************/
+.gfgShippingDiscountParentContainer {
+    width: 100%;
+    border-radius: 8px;
+    border: 1.8px solid #9ebadc;
+    overflow: hidden;
+    margin-bottom: 10px;
+  }
+  
+  .gfgShippingDiscountTopSectionContainer {
+    width: 100%;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #4b556c;
+    .titleIconWrapper {
+      width: 50px;
+      height: 50px;
+      border-radius: 6px;
+      overflow: hidden;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  
+    .titleBarTextContainer {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      overflow: hidden;
+      .titleBarMainHeading {
+        text-align: left;
+        font-size: 18px;
+        line-height: normal;
+        color: #ffffff;
+        font-weight: bold;
+        max-width: 350px;
+        word-wrap: break-word;
+      }
+  
+      .titleBarSubHeading {
+        text-align: left;
+        font-size: 13px;
+        line-height: normal;
+        color: #ffffff;
+        font-weight: normal;
+        max-width: 350px;
+        word-wrap: break-word;
+      }
+    }
+  }
+  
+  .gfgShippingDiscountBottomSectionContainer {
+    height: auto;
+    padding: 10px 16px;
+  
+    .gfgDynamicProgressBarAndTextMessageWrapper {
+      padding: 5px 0px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      .gfgDynamicProgressBarWrapper {
+        display: block;
+        position: relative;
+        width: 100%;
+        position: relative;
+        height: 12px;
+        border-radius: 12px;
+        box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+        .gfgDynamicProgressBarIndicator {
+          position: absolute;
+          display: grid;
+          place-items: center;
+          top: -37%;
+          width: 22px;
+          height: 22px;
+          border-radius: 50%;
+          background-color: #ffffff;
+          box-shadow: 0px 0px 23.283px 0px rgba(0, 0, 0, 0.25), 0px 1.963px 1.963px 0px rgba(0, 0, 0, 0.1),
+            0px 1.963px 2.944px 0px rgba(255, 255, 255, 0.25);
+  
+          .gfgDynamicProgressBarInnerIndicator {
+            display: block;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+          }
+        }
+        .gfgDynamicProgressBar {
+          display: block;
+          height:100%;
+          /* position: absolute;
+          left: 0;
+          top: 0;
+          bottom: 0; */
+          border-radius: 12px;
+          transition: all 1.5s ease-in-out;
+        }
+      }
+  
+      .gfgDynamicTextMessageAndIconWrapper {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+  
+        .gfgDynamicProgressBarTextMessage {
+          text-align: left;
+          line-height: normal;
+        }
+        .gfgDynamicProgressBarIconWrapper {
+          width: 22px;
+          height: 22px;
+          overflow: hidden;
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+          }
+        }
+      }
+    }
+  
+    .gfgVerticalStepperProgressBarContainer {
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      gap: 18px;
+      .gfgVerticalProgressBar {
+        display: block;
+        position: absolute;
+        height: 100%;
+        width: 6px;
+        left: 13px;
+        /* transform: translate(149%, 4%); */
+        /* transform-origin: center; */
+        background-color: #9ebadc;
+        z-index: 1;
+        border-radius: 12px;
+        box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+      }
+  
+      .gfgVerticalStepperProgressBarItem {
+        display: grid;
+        grid-template-columns: 32px 1fr;
+        align-items: center;
+        column-gap: 5px;
+        .gfgVerticalStepperProgressBarIconWrapper {
+          width: 32px;
+          height: 32px;
+          border-radius: 50%;
+          overflow: hidden;
+          background-color: #ffffff;
+          border: 2px solid #b9b9b9;
+          z-index: 2;
+          box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+          .gfgVerticalStepperProgressBarIcon {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+          }
+        }
+  
+        .gfgVerticalStepperProgressBarText {
+          font-size: 14px;
+          line-height: normal;
+          text-align: left;
+          color: #000000;
+          font-weight: 600;
+        }
+      }
+    }
+  
+    .gfgHorizontalStepperProgressBarContainer {
+      overflow: hidden;
+      width: 100%;
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-around;
+  
+      .gfgHorizontalProgressBar {
+        display: block;
+        position: absolute;
+        height: 6px;
+        width: 100%;
+        margin: 0 auto;
+        border-radius: 5px;
+        transform: translateY(12px);
+        transform-origin: center;
+        background-color: #9ebadc;
+        z-index: 1;
+        box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+      }
+  
+      .gfgHorizontalStepperProgressBarItem {
+        display: grid;
+        row-gap: 8px;
+        justify-items: center;
+        .gfgHorizontalStepperProgressBarIconWrapper {
+          width: 32px;
+          height: 32px;
+          border-radius: 50%;
+          overflow: hidden;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          z-index: 2;
+          background-color: #ffffff;
+          border: 2px solid #b9b9b9;
+          box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+          img {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            border-radius: 50%;
+            object-fit: contain;
+          }
+        }
+  
+        .gfgHorizontalStepperProgressBarText {
+          max-width: 120px;
+          font-size: 14px;
+          line-height: normal;
+          text-align: center;
+          color: #000000;
+          font-weight: 600;
+          word-wrap: break-word;
+        }
+      }
+    }
+  }
+  
+/*******************************************SHIPPING DISCOUNT -> end ****************************************/
+
+/*******************************************UNIFIED WIDGET -> start ****************************************/
+.gfgUnifiedWgtParentContainer {
+    width: 100%;
+    border-radius: 8px;
+    border: 1.8px solid #9ebadc;
+    overflow: hidden;
+    margin-bottom: 10px;
+  }
+  .gfgUnfiedWgtTopSectionContainer {
+    width: 100%;
+    padding: 16px 16px 8px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* background-color: #4b556c; */
+  
+    .titleIconWrapper {
+      width: 50px;
+      height: 50px;
+      border-radius: 6px;
+      overflow: hidden;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  
+    .titleBarTextContainer {
+      overflow: hidden;
+      width: 100%;
+      display:grid;
+      place-items: center;
+      .titleBarMainHeading {
+        text-align: center;
+        font-size: 16px;
+        color: #ffffff;
+        font-weight: bold;
+        line-height: normal;
+      }
+    }
+  }
+  .gfgUnifiedWgtBottomSectionContainer {
+    height: auto;
+    padding: 10px 16px 16px 16px;
+  
+    .gfgUnifiedWgtProgressBarIconTextMessageWrapper {
+      padding: 5px 0px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+  
+      .gfgDynamicProgressBarWrapper {
+        display: block;
+        position: relative;
+        width: 100%;
+        height: 12px;
+        border-radius: 12px;
+        box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+  
+        .gfgDynamicProgressBarIndicator {
+          position: absolute;
+          display: grid;
+          place-items: center;
+          top: -37%;
+          width: 22px;
+          height: 22px;
+          border-radius: 50%;
+          background-color: #ffffff;
+          box-shadow: 0px 0px 23.283px 0px rgba(0, 0, 0, 0.25), 0px 1.963px 1.963px 0px rgba(0, 0, 0, 0.1),
+            0px 1.963px 2.944px 0px rgba(255, 255, 255, 0.25);
+  
+          .gfgDynamicProgressBarInnerIndicator {
+            display: block;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+          }
+        }
+  
+        .gfgDynamicProgressBar {
+          display: block;
+          height: 100%;
+          border-radius: 12px;
+          transition: all 1.5s ease-in-out;
+        }
+      }
+  
+      .gfgDynamicTextMessageAndIconWrapper {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+  
+        .gfgDynamicProgressBarTextMessage {
+          text-align: left;
+          line-height: normal;
+        }
+        .gfgDynamicProgressBarIconWrapper {
+          width: 22px;
+          height: 22px;
+          overflow: hidden;
+  
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+          }
+        }
+      }
+    }
+  
+    .gfgVerticalStepperProgressBarContainer {
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      gap: 18px;
+  
+      .gfgVerticalProgressBar {
+        display: block;
+        position: absolute;
+        height: 100%;
+        width: 6px;
+        left: 13px;
+        background-color: #9ebadc;
+        z-index: 1;
+        border-radius: 12px;
+        box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+      }
+  
+      .gfgVerticalStepperProgressBarItem {
+        display: grid;
+        grid-template-columns: 32px 1fr;
+        align-items: center;
+        column-gap: 5px;
+  
+        .gfgVerticalStepperProgressBarIconWrapper {
+          width: 32px;
+          height: 32px;
+          border-radius: 50%;
+          overflow: hidden;
+          background-color: #ffffff;
+          border: 2px solid #b9b9b9;
+          z-index: 2;
+          box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+  
+          .gfgVerticalStepperProgressBarIcon {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+          }
+        }
+  
+        .gfgVerticalStepperProgressBarText {
+          font-size: 14px;
+          line-height: normal;
+          text-align: left;
+          color: #000000;
+          font-weight: 600;
+        }
+      }
+    }
+  
+    .gfgHorizontalStepperProgressBarContainer {
+      overflow: hidden;
+      width: 100%;
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      
+      .gfgHorizontalProgressBar{
+        /* width: 33.3333%;
+        background-color: green; */
+        display: block;
+        position: absolute;
+        height: 10px;
+        /* width: 100%; */
+        margin: 0 auto;
+        border-radius: 5px;
+        z-index: 1;
+        display: block;
+        box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+      }
+  
+      .gfgHorizontalStepperProgressBarItem {
+        display: grid;
+        row-gap: 8px;
+        justify-items: center;
+  
+        .gfgHorizontalStepperProgressBarIconWrapper, .gfgHorizontalStepperProgressBarIcon {
+          width: 32px;
+          height: 32px;
+          border-radius: 50%;
+          overflow: hidden;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          z-index: 2;
+          background-color: #dbdbdb;
+          /* border: 2px solid #b9b9b9; */
+          /* box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px; */
+  
+          .gfgHorizontalStepperProgressBarIcon {
+            background-color: unset;
+            border-radius: 50%;
+            display: grid;
+            align-items: center;
+            width: 30px;
+            height: 30px;
+          }
+        }
+  
+        .gfgHorizontalStepperProgressBarText {
+          max-width: 65px;
+          font-size: 12px;
+          line-height: normal;
+          text-align: center;
+          color: #000000;
+          font-weight: 600;
+          word-wrap: break-word;
+        }
+      }
+    }
+  
+    .gfgHorizontalStepperProgressBarStickParentContainer{
+      position: absolute;
+      width: 100%;
+      transform: translateY(11px);
+    }
+    .gfgHorizontalStepperProgressBarStickWrapper{
+            overflow: hidden;
+            width: 100%;
+            background-color: grey;
+            position: absolute;
+            height: 10px;
+            border-radius: 5px;
+            display: block;
+            position: absolute;
+            margin: 0 auto;
+            border-radius: 5px;
+            z-index: 1;
+            box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+    }
+  }
+  /*******************************************UNIFIED WIDGET -> end ****************************************/
+  /*******************************************CUSTOM FUNCTION BUY X GET Y WIDGET -> START **************************************/
+
+    .gfgRowFlexContainer {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .gfgColFlexContainer {
+        display: flex;
+        height: 100%;
+        flex-grow: 0;
+        flex-direction: column;
+        gap: 4px;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .gfgBuyXGetYCustomDiscountAccordionAction {
+        cursor: pointer;
+        border: 0.8px solid var(--outline-color, #3c3c3c);
+        border-radius: var(--corner-radius, 6px);
+        padding: 8px 16px;
+        box-sizing: border-box;
+        min-height: 5rem;
+        transition: border-radius 0.2s ease;
+    }
+    .gfgBuyXGetYCustomDiscountAccordionAction.accordion-state-open {
+        border-radius: 0 0 var(--corner-radius, 6px) var(--corner-radius, 6px);
+    }
+    .gfgBXGY-badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 22px;
+        height: 22px;
+        padding: 0 6px;
+        border-radius: 11px;
+        background: var(--fg-highlight, #e74c3c);
+        color: #fff;
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 1;
+        flex-shrink: 0;
+        margin-left: auto;
+    }
+    .gfgBuyXGetYCustomDiscountAccordionBodyContainer {
+        max-height: 0px;
+        width: 100%;
+        overflow: hidden;
+        transition: max-height 0.2s ease;
+        border-radius: var(--corner-radius, 6px) var(--corner-radius, 6px) 0 0;
+        border: none;
+        position: relative;
+    }
+    .gfgBuyXGetYCustomDiscountAccordionBody{
+        /* margin: 13px; */
+        transition: transform 0.2s ease-out;
+    }
+    .gfgBuyXGetYCustomDiscountScrollButton {
+        cursor: pointer;
+        position: absolute;
+        top: 50%;
+        place-items: center;
+        border-radius: 50%;
+        box-shadow: 0px 4px 10px -4px;
+        transform: translateY(-50%);
+        z-index: 2;
+        background-color: rgb(255, 255, 255);
+        height: 25px;
+        width: 25px;
+        transition: opacity 0.25s ease;
+        &.left {
+            left: 5px;
+            svg {
+                transform: rotate(-90deg);
+            }
+        }
+        &.right {
+            right: 5px;
+            svg {
+                transform: rotate(90deg);
+            }
+        }
+        svg {
+            width: 25px;
+            height: 25px;
+        }
+    }
+    .gfgBuyXGetYCustomDiscountAccordionBodyContainer.accordion-state-open {
+        max-height: 305px;
+        border: 0.8px solid var(--outline-color, #3c3c3c);
+        border-bottom: none;
+    }
+    .gfgBuyXGetYCustomDiscountAccordionBodyContainer.accordion-state-open.gfgBuyXGetYAccordionBodyVertical {
+        max-height: 350px;
+    }
+    /* .gfgBuyXGetYCustomDiscountAccordionAction:hover {
+        outline: 0.8px solid #3c3c3c;
+    } */
+    .gfgBuyXGetYCustomDiscountParentContainer {
+        margin-top: 0.5rem;
+        background-color: transparent;
+    }
+    .gfgCartPageWrapperV2 .gfgBuyXGetYCustomDiscountParentContainer_CART_PAGE {
+        max-width: 36rem;
+    }
+    .gfgCartPageWrapperV2 .gfgBuyXGetYCustomDiscountParentContainer_SIDE_CART {
+        max-width: 37rem;
+    }
+    .gfgBuyXGetYAccordionTitleContainer {
+        flex: 1 1 auto;
+        min-width: 0;
+        justify-content: flex-start;
+    }
+    /* Preset icon colour — applied in CSS, not with setAttribute("fill") on the <svg>.
+       `fill` is inherited, so a root attribute only reaches shapes that declare no fill of their
+       own; 4 of the 10 SVG_ICONS presets hardcode one (GIFT_ICON / SHIPPING_ICON #2A2A2A,
+       CHECK_MARK_ICON black, DISCOUNT_ICON_CIRCULAR_STROKE #1c1c1c) and silently ignored the
+       merchant's setting. A stylesheet rule outranks a presentation attribute, so this reaches all
+       of them. Same approach as globalWidgets' .gfgGW-icon and .gfgCCDProgressBarCheckmark.
+       The renderer only sets `color` on the container.
+       Scoped to elements that ALREADY declare the attribute, and never to `none` — an unfilled or
+       unstroked shape is a deliberate cut-out, and painting it would fill holes in the artwork. */
+    .gfgBuyXGetYAccordionIcon svg {
+        fill: currentColor;
+    }
+    .gfgBuyXGetYAccordionIcon svg [fill]:not([fill="none"]) {
+        fill: currentColor;
+    }
+    .gfgBuyXGetYAccordionIcon svg [stroke]:not([stroke="none"]) {
+        stroke: currentColor;
+    }
+    .gfgBuyXGetYAccordionIcon {
+        height: 30px;
+        width: 30px;
+        object-fit: contain;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+    }
+    .gfgBuyXGetYAccordionIconImg {
+        max-width: 100%;
+        max-height: 100%;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+    }
+    .gfgAccordionControl{
+        transition: rotate 0.2s ease-out;
+        rotate: 0deg;
+    }
+    .gfgAccordionControl.accordion-state-open {
+        rotate: 180deg;
+    }
+    .gfgAccordionControl svg {
+        width: 22px;
+        height: 22px;
+    }
+    .gfgBuyXGetYAccordionTitle{
+        font-weight: 600;
+        font-size: 16px;
+    }
+    .gfgBXGY-text-highlight {
+        color: var(--fg-highlight, #199800);
+        font-weight: 700;
+    }
+    .gfgBXGY-text-link,
+    .gfgBXGY-product-link {
+        color: inherit;
+        text-decoration: none;
+    }
+    .gfgBXGY-text-link:hover,
+    .gfgBXGY-text-link:active,
+    .gfgBXGY-product-link:hover,
+    .gfgBXGY-product-link:active {
+        text-decoration: underline;
+        text-underline-offset: 2px;
+        opacity: 0.75;
+    }
+    .gfgAccordionChild {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .gfgAccordionChild.gfgBuyXGetYAccordionTitle {
+        display: inline;
+        text-align: left;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+        min-width: 0;
+    }
+    .gfgBuyXGetYProductListWrapper {
+        display: flex;
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 8px;
+        scroll-behavior: smooth;
+        padding: var(--widget-padding, 8px);
+        align-items: stretch;
+    }
+    @supports not selector(::-webkit-scrollbar) {
+        .gfgBuyXGetYProductListWrapper {
+            scrollbar-width: thin;
+            scrollbar-color: rgba(0,0,0,0.2) transparent;
+        }
+    }
+    .gfgBuyXGetYProductListWrapper::-webkit-scrollbar {
+        height: 4px;
+    }
+    .gfgBuyXGetYProductListWrapper::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    .gfgBuyXGetYProductListWrapper::-webkit-scrollbar-thumb {
+        background: rgba(0,0,0,0.2);
+        border-radius: 4px;
+    }
+    .gfgBuyXGetYProductListWrapper::-webkit-scrollbar-button {
+        display: none;
+        width: 0;
+        height: 0;
+    }
+    .gfgBuyXGetYProductListWrapper.gfgTwoColumnGrid .gfgBuyXGetYProductCardWrapper,
+    .gfgBuyXGetYProductListWrapper.gfgThreeColumnGrid .gfgBuyXGetYProductCardWrapper {
+        flex: 1 0 135px;
+        width: auto;
+    }
+    .gfgBuyXGetYProductListWrapper.gfgTwoColumnGrid .gfgBuyXGetYProductImage,
+    .gfgBuyXGetYProductListWrapper.gfgThreeColumnGrid .gfgBuyXGetYProductImage {
+        height: 145px;
+        object-fit: cover;
+    }
+    .gfgBuyXGetYProductDiscountedPrice {
+        font-weight: 600;
+        font-size: 15px;
+    }
+    .gfgBuyXGetYProductOriginalPrice {
+        text-decoration: line-through;
+        font-size: 12px;
+        opacity: 0.5;
+    }
+    .gfgBuyXGetYProductTitle{
+        margin: 0;
+        text-align: start;
+        font-size: 14px;
+        height: 36px;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        line-clamp: 2;
+        -webkit-line-clamp: 2;
+        line-height: 1.2;
+        max-height: calc(1.2em * 2);
+    }
+    .gfgBuyXGetYProductImage{
+        border: 1px solid rgb(0 0 0 / 8%);
+        width: 100%;
+        flex-shrink: 0;
+        aspect-ratio: 1;
+        object-fit: contain;
+        border-radius: 8px;
+        overflow: hidden;
+        /* box-shadow: 0px 4px 5px -2px rgba(0,0,0,0.1); */
+    }
+    .gfgBuyXGetYProductBtn {
+        width: 100%;
+        border: none;
+        font-weight: 600;
+        padding: 10px 8px;
+        text-align: center;
+        border-radius: 5px;
+        font-size: 15px;
+        cursor: pointer;
+        box-sizing: border-box;
+    }
+    .gfgBuyXGetYProductBtn.disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+    .gfgBuyXGetYProductBtn:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+    /* ── BXGY Button States ── */
+    .gfgBXGY-btn-locked {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+    .gfgBXGY-btn-locked svg {
+        width: 1.3em;
+        height: 1.3em;
+    }
+    .gfgBXGY-btn-remove {
+        cursor: pointer;
+    }
+
+    /* ── BXGY Button Animation States ── */
+    .gfgBXGY-btn-spinner {
+        display: inline-block;
+        width: 16px;
+        height: 16px;
+        border: 2px solid currentColor;
+        border-top-color: transparent;
+        border-radius: 50%;
+        animation: gfgBXGY-spin 0.6s linear infinite;
+    }
+
+    .gfgBXGY-btn-loading {
+        pointer-events: none;
+        cursor: default;
+        opacity: 1 !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .gfgBXGY-btn-success {
+        background: #4caf50 !important;
+        color: #fff !important;
+        border-color: #4caf50 !important;
+        cursor: default;
+        pointer-events: none;
+        opacity: 1 !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    .gfgBXGY-btn-check {
+        display: block;
+        width: 28px;
+        height: 28px;
+        flex-shrink: 0;
+        animation: gfgBXGY-successPop 400ms ease forwards;
+    }
+
+    .gfgBXGY-btn-check path {
+        stroke-dasharray: 20;
+        stroke-dashoffset: 20;
+        animation: gfgBXGY-checkDraw 400ms ease forwards 100ms;
+    }
+
+    .gfgBXGY-btn-exit {
+        animation: gfgBXGY-btnExit 300ms ease forwards;
+    }
+
+    .gfgBXGY-btn-enter {
+        animation: gfgBXGY-btnEnter 300ms ease forwards;
+    }
+
+    @keyframes gfgBXGY-spin {
+        to { transform: rotate(360deg); }
+    }
+
+    @keyframes gfgBXGY-successPop {
+        0%   { transform: scale(0.85); opacity: 0.7; }
+        50%  { transform: scale(1.08); }
+        100% { transform: scale(1); opacity: 1; }
+    }
+
+    @keyframes gfgBXGY-checkDraw {
+        to { stroke-dashoffset: 0; }
+    }
+
+    @keyframes gfgBXGY-btnExit {
+        to { opacity: 0; transform: scale(0.85); }
+    }
+
+    @keyframes gfgBXGY-btnEnter {
+        from { opacity: 0; transform: scale(0.85); }
+        to   { opacity: 1; transform: scale(1); }
+    }
+
+    .gfgBuyXGetYProductCardWrapper{
+        display: flex;
+        flex-shrink: 0;
+        flex-grow: 0;
+        gap: 8px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        width: 135px;
+
+        .gfgBuyXGetYProductBtn:active {
+            scale: 0.98;
+        }
+
+        .gfgColFlexContainer {
+            align-items: start;
+        }
+
+        .gfgRowFlexContainer {
+            height: fit-content;
+        }
+
+        .gfgProductCardPriceContainer{
+            height: 15px;
+        }
+    }
+    .gfgBuyXGetYCardTopGroup {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+    .gfgBuyXGetYCardBottomGroup {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        width: 100%;
+        margin-top: auto;
+        flex-grow: 1;
+        justify-content: flex-end;
+    }
+    .gfgBuyXGetYCardBottomGroup .gfgBuyXGetYVariantSelectorSelectInputContainer {
+        width: 100%;
+        gap: 0;
+    }
+    .gfgBuyXGetYCardBottomGroup .gfgBuyXGetYVariantSelectorSelectInputWrapper {
+        height: 26px;
+    }
+    .gfgBuyXGetYCardBottomGroup .gfgBuyXGetYVariantSelectorSelectInputWrapper select {
+        font-size: 11px;
+        padding: 3px 22px 3px 6px;
+        outline: none !important;
+        border: 1px solid #dedede !important;
+        box-shadow: none !important;
+        background-color: #fff !important;
+    }
+    .gfgBuyXGetYCardBottomGroup .gfgBuyXGetYVariantSelectorSelectInputWrapper select:focus,
+    .gfgBuyXGetYCardBottomGroup .gfgBuyXGetYVariantSelectorSelectInputWrapper select:focus-visible {
+        outline: none !important;
+        border-color: #979797 !important;
+        box-shadow: none !important;
+    }
+    .gfgBuyXGetYCardBottomGroup .gfgBuyXGetYVariantSelectorSelectInputIcon {
+        right: 5px;
+        width: 20px;
+        height: 20px;
+    }
+
+    /* ── Vertical layout (products stacked vertically, card flows horizontally) ── */
+    .gfgBuyXGetYProductListWrapper.gfgBuyXGetYProductListVertical {
+        flex-direction: column;
+        overflow-x: hidden;
+        overflow-y: auto;
+        max-height: 305px;
+        gap: 0;
+        padding: 0 !important;
+    }
+    .gfgBuyXGetYAccordionBodyVertical .gfgBuyXGetYCustomDiscountScrollButton,
+    .gfgBuyXGetYProductListVertical ~ .gfgBuyXGetYCustomDiscountScrollButton {
+        display: none;
+    }
+    .gfgBuyXGetYProductListVertical::-webkit-scrollbar {
+        width: 4px;
+    }
+    .gfgBuyXGetYProductListVertical::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    .gfgBuyXGetYProductListVertical::-webkit-scrollbar-thumb {
+        background: rgba(0,0,0,0.2);
+        border-radius: 4px;
+    }
+    .gfgBuyXGetYProductListVertical::-webkit-scrollbar-button {
+        display: none;
+        width: 0;
+        height: 0;
+    }
+    @supports not selector(::-webkit-scrollbar) {
+        .gfgBuyXGetYProductListVertical {
+            scrollbar-width: thin;
+            scrollbar-color: rgba(0,0,0,0.2) transparent;
+        }
+    }
+    .gfgBuyXGetYProductListVertical .gfgBuyXGetYProductCardVertical {
+        display: grid;
+        grid-template-columns: var(--image-size, 60px) 3fr 1.3fr;
+        align-items: center;
+        width: 100%;
+        gap: 12px;
+        padding: var(--widget-padding, 10px 12px);
+        box-sizing: border-box;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    }
+    .gfgBuyXGetYProductListVertical .gfgBuyXGetYProductCardVertical:last-child {
+        border-bottom: none;
+    }
+    .gfgBuyXGetYCardVerticalImageContainer {
+        width: var(--image-size, 60px);
+        height: var(--image-size, 60px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+    }
+    .gfgBuyXGetYCardVerticalImageContainer .gfgBuyXGetYProductImage {
+        width: 100%;
+        height: 100%;
+        aspect-ratio: 1;
+        object-fit: contain;
+        border-radius: 6px;
+    }
+    .gfgBuyXGetYCardVerticalDetails {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        min-width: 0;
+        overflow: hidden;
+    }
+    .gfgBuyXGetYCardVerticalDetails .gfgBuyXGetYProductTitle {
+        font-size: 13px;
+        height: auto;
+        max-height: none;
+        line-clamp: 2;
+        -webkit-line-clamp: 2;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        line-height: 1.2;
+    }
+    .gfgBuyXGetYCardVerticalDetails .gfgProductCardPriceContainer {
+        height: auto;
+        flex-grow: 0;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+    .gfgBuyXGetYCardVerticalDetails .gfgBuyXGetYProductOriginalPrice {
+        font-size: 11px;
+    }
+    .gfgBuyXGetYCardVerticalDetails .gfgBuyXGetYProductDiscountedPrice {
+        font-size: 13px;
+    }
+    .gfgBuyXGetYCardVerticalDetails .gfgBuyXGetYVariantSelectorSelectInputContainer {
+        width: 100%;
+        gap: 0;
+    }
+    .gfgBuyXGetYCardVerticalDetails .gfgBuyXGetYVariantSelectorSelectInputWrapper {
+        height: 24px;
+        align-items: center;
+    }
+    .gfgBuyXGetYCardVerticalDetails .gfgBuyXGetYVariantSelectorSelectInputWrapper select {
+        font-size: 11px;
+        padding: 3px 22px 3px 6px;
+        outline: none !important;
+        border: 1px solid #dedede !important;
+        box-shadow: none !important;
+        background-color: #fff !important;
+    }
+    .gfgBuyXGetYCardVerticalDetails .gfgBuyXGetYVariantSelectorSelectInputIcon {
+        right: 5px;
+        width: 20px;
+        height: 20px;
+    }
+    .gfgBuyXGetYCardVerticalAction .gfgBuyXGetYProductBtn {
+        white-space: nowrap;
+    }
+
+    .gfgBuyXGetYSingleProductCard.gfgBuyXGetYVariantSelector {
+        height: unset;
+        padding: 15px;
+        display: flex;
+        flex-direction: row;
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+    .gfgBuyXGetYSingleProductCard .gfgBuyXGetYProductImage {
+        border: 2px solid rgb(0 0 0 / 8%);
+        width: 125px;
+        height: 125px;
+        flex-shrink: 0;
+        aspect-ratio: 1;
+        object-fit: contain;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+
+    .gfgBuyXGetYSingleProductCard .gfgBuyXGetYSingleProductDetailsColumn {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        flex: 1;
+        min-width: 0;
+        align-self: stretch;
+    }
+
+    .gfgBuyXGetYSingleProductCard .gfgBuyXGetYProductTitle {
+        font-size: 16px;
+        height: unset;
+    }
+
+    .gfgBuyXGetYSingleProductCard .gfgBuyXGetYProductOriginalPrice {
+        font-size: 14px;
+        text-decoration: line-through;
+    }
+
+    .gfgBuyXGetYSingleProductCard .gfgBuyXGetYProductDiscountedPrice {
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .gfgBuyXGetYSingleProductCard .gfgBuyXGetYVariantSelectorSelectInputContainer {
+        width: 100%;
+    }
+
+    .gfgBuyXGetYSingleProductCard .gfgProductCardPriceContainer {
+        justify-content: flex-start;
+        height: auto;
+    }
+
+    .gfgBuyXGetYSingleProductCard .gfgBuyXGetYVariantSelectorSelectInputWrapper select {
+        padding: 6px 26px 6px 8px;
+        font-size: 14px;
+    }
+
+    .gfgBuyXGetYSingleProductCard .gfgBuyXGetYProductBtn {
+        width: 100%;
+        padding: 8px;
+        font-size: 14px;
+        margin-top: auto;
+    }
+
+    .gfgBuyXGetYVariantSelectorSelectInputWrapper {
+        width: 100%;
+        position: relative;
+        display: flex;
+    }
+    .gfgBuyXGetYVariantSelectorSelectInputWrapper select {
+        appearance: none;
+        padding-right: 30px;
+        outline: none;
+        border: 1px solid #dedede;
+        border-radius: 5px;
+        background-color: #fff;
+        text-overflow: ellipsis;
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+    }
+    .gfgBuyXGetYVariantSelectorSelectInputWrapper select:focus-visible {
+        box-shadow: none;
+    }
+    .gfgBuyXGetYVariantSelectorSelectInputWrapper select:focus{
+        outline: none;
+        border-color: #979797;
+    }
+    .gfgBuyXGetYVariantSelectorSelectInputWrapper select.gfg-variant-select-error {
+        border-color: #e51c23 !important;
+        animation: gfg-shake 0.4s ease;
+    }
+    @keyframes gfg-shake {
+        0%, 100% { transform: translateX(0); }
+        20%, 60% { transform: translateX(-2px); }
+        40%, 80% { transform: translateX(2px); }
+    }
+    /* .gfgBuyXGetYVariantSelectorSelectInputWrapper::after {
+        content: url("../../../../../d1cjetlwgplgi5.cloudfront.net/public/CaretDown.svg");
+        font-size: 2rem; 
+        top: 8px;
+        right: 10px;
+        position: absolute;
+    } */
+    .gfgBuyXGetYVariantSelectorSelectInputIcon {
+        content: url("../../../../../d1cjetlwgplgi5.cloudfront.net/public/CaretDown.svg");
+        width: 20px;
+        height: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        right: 10px;
+        position: absolute;
+        pointer-events: none;
+    }
+    .gfgBuyXGetYVariantSelectorSelectInputContainer {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 5px;
+    }
+    .gfgBuyXGetYVariantSelectorSelectInputLabel {
+        font-size: 15px;
+        color: #3c3c3c;
+    }
+    .gfgBuyXGetYVariantSelectorSelectInput {
+        padding: 10px;
+        width: 100%;
+        position: relative;
+    }
+    .gfgLoader {
+        width: 14px;
+        height: 14px;
+        border: 2.5px solid var(--gfg-loader-color);
+        border-bottom-color: transparent;
+        border-radius: 50%;
+        display: inline-block !important;
+        box-sizing: border-box;
+        animation: rotation 1s linear infinite;
+    }
+
+    @keyframes rotation {
+        0% {
+            transform: rotate(0deg);
+        }
+
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+    
+  /******************************************* CUSTOM FUNCTION BUY X GET Y WIDGET -> END ****************************************/
+
+
+  /*******************************************  SHIPPING DISCOUNT WIDGET -> START ****************************************/
+
+  .gfgShippingDiscountParentContainer {
+    width: 100%;
+    border-radius: 8px;
+    border: 1.8px solid #9ebadc;
+    overflow: hidden;
+    margin-bottom: 10px;
+  }
+  
+  .gfgShippingDiscountTopSectionContainer {
+    width: 100%;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #4b556c;
+    .titleIconWrapper {
+      width: 50px;
+      height: 50px;
+      border-radius: 6px;
+      overflow: hidden;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  
+    .titleBarTextContainer {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      overflow: hidden;
+      .titleBarMainHeading {
+        text-align: left;
+        font-size: 18px;
+        line-height: normal;
+        color: #ffffff;
+        font-weight: bold;
+        max-width: 350px;
+        word-wrap: break-word;
+      }
+  
+      .titleBarSubHeading {
+        text-align: left;
+        font-size: 13px;
+        line-height: normal;
+        color: #ffffff;
+        font-weight: normal;
+        max-width: 350px;
+        word-wrap: break-word;
+      }
+    }
+  }
+  
+  .gfgShippingDiscountBottomSectionContainer {
+    height: auto;
+    padding: 10px 16px;
+  
+    .gfgDynamicProgressBarAndTextMessageWrapper {
+      padding: 5px 0px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      .gfgDynamicProgressBarWrapper {
+        display: block;
+        position: relative;
+        width: 100%;
+        position: relative;
+        height: 12px;
+        border-radius: 12px;
+        box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+        .gfgDynamicProgressBarIndicator {
+          position: absolute;
+          display: grid;
+          place-items: center;
+          top: -37%;
+          width: 22px;
+          height: 22px;
+          border-radius: 50%;
+          background-color: #ffffff;
+          box-shadow: 0px 0px 23.283px 0px rgba(0, 0, 0, 0.25), 0px 1.963px 1.963px 0px rgba(0, 0, 0, 0.1),
+            0px 1.963px 2.944px 0px rgba(255, 255, 255, 0.25);
+  
+          .gfgDynamicProgressBarInnerIndicator {
+            display: block;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+          }
+        }
+        .gfgDynamicProgressBar {
+          display: block;
+          height:100%;
+          /* position: absolute;
+          left: 0;
+          top: 0;
+          bottom: 0; */
+          border-radius: 12px;
+          transition: all 1.5s ease-in-out;
+        }
+      }
+  
+      .gfgDynamicTextMessageAndIconWrapper {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+  
+        .gfgDynamicProgressBarTextMessage {
+          text-align: left;
+          line-height: normal;
+        }
+        .gfgDynamicProgressBarIconWrapper {
+          width: 22px;
+          height: 22px;
+          overflow: hidden;
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+          }
+        }
+      }
+    }
+  
+    .gfgVerticalStepperProgressBarContainer {
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      gap: 18px;
+      .gfgVerticalProgressBar {
+        display: block;
+        position: absolute;
+        height: 100%;
+        width: 6px;
+        left: 13px;
+        /* transform: translate(149%, 4%); */
+        /* transform-origin: center; */
+        background-color: #9ebadc;
+        z-index: 1;
+        border-radius: 12px;
+        box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+      }
+  
+      .gfgVerticalStepperProgressBarItem {
+        display: grid;
+        grid-template-columns: 32px 1fr;
+        align-items: center;
+        column-gap: 5px;
+        .gfgVerticalStepperProgressBarIconWrapper {
+          width: 32px;
+          height: 32px;
+          border-radius: 50%;
+          overflow: hidden;
+          background-color: #ffffff;
+          border: 2px solid #b9b9b9;
+          z-index: 2;
+          box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+          .gfgVerticalStepperProgressBarIcon {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+          }
+        }
+  
+        .gfgVerticalStepperProgressBarText {
+          font-size: 14px;
+          line-height: normal;
+          text-align: left;
+          color: #000000;
+          font-weight: 600;
+        }
+      }
+    }
+  
+    .gfgHorizontalStepperProgressBarContainer {
+      overflow: hidden;
+      width: 100%;
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-around;
+  
+      .gfgHorizontalProgressBar {
+        display: block;
+        position: absolute;
+        height: 6px;
+        width: 100%;
+        margin: 0 auto;
+        border-radius: 5px;
+        transform: translateY(12px);
+        transform-origin: center;
+        background-color: #9ebadc;
+        z-index: 1;
+        box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+      }
+  
+      .gfgHorizontalStepperProgressBarItem {
+        display: grid;
+        row-gap: 8px;
+        justify-items: center;
+        .gfgHorizontalStepperProgressBarIconWrapper {
+          width: 32px;
+          height: 32px;
+          border-radius: 50%;
+          overflow: hidden;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          z-index: 2;
+          background-color: #ffffff;
+          border: 2px solid #b9b9b9;
+          box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+          img {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            border-radius: 50%;
+            object-fit: contain;
+          }
+        }
+  
+        .gfgHorizontalStepperProgressBarText {
+          max-width: 120px;
+          font-size: 14px;
+          line-height: normal;
+          text-align: center;
+          color: #000000;
+          font-weight: 600;
+          word-wrap: break-word;
+        }
+      }
+    }
+  }
+  
+  /*******************************************  SHIPPING DISCOUNT WIDGET -> END ****************************************/
+
+
+
+
+/*xxxxxxxxxxxxxxxxxxxxxx Add only app specific css sections below this line xxxxxxxxxxxxxxxxxxxxxxxxxx*/

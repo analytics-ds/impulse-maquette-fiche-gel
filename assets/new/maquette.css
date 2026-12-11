@@ -1,0 +1,99 @@
+/* Blocs ajoutés par la maquette datashake. Valeurs reprises de DA.md (impulse-nutrition.fr) :
+   textes #1b232f, rose #f6dde3, framboise #c62b53, gris #f6f5f5 / #eeeeee, rayons 16px / 40px / 4px,
+   titres Antonio capitales, texte Bricolage Grotesque. */
+.mq-section{position:relative;font-family:"Bricolage Grotesque",sans-serif;color:#1b232f;padding:56px 0}
+.mq-section--pink{background:#f6dde3}
+.mq-section--grey{background:#f6f5f5}
+.mq-wrap{max-width:1440px;margin:0 auto;padding:0 5rem;box-sizing:border-box}
+@media (max-width:989px){.mq-wrap{padding:0 1.5rem}.mq-section{padding:40px 0}}
+.mq-title{font-family:Antonio,sans-serif;text-transform:uppercase;font-weight:300;font-size:56px;line-height:1;margin:0 0 28px;letter-spacing:0}
+.mq-title strong{font-weight:700}
+@media (max-width:749px){.mq-title{font-size:36px}}
+.mq-sub{font-family:Antonio,sans-serif;text-transform:uppercase;font-weight:700;font-size:20px;line-height:1.1;margin:0 0 10px}
+.mq-text{font-size:16px;line-height:1.5;margin:0 0 12px}
+.mq-small{font-size:12px;line-height:16px;color:#666}
+.mq-link{color:#1b232f;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* Réponse courte en introduction de collection */
+.mq-intro{padding:28px 0 0}
+.mq-intro__box{background:#f6f5f5;border-radius:16px;padding:24px 28px;display:flex;gap:28px;align-items:flex-start}
+.mq-intro__label{flex:0 0 auto;font-family:Antonio,sans-serif;text-transform:uppercase;font-weight:700;font-size:20px;background:#1b232f;color:#fff;border-radius:40px;padding:8px 18px}
+.mq-intro__text{font-size:17px;line-height:1.55;margin:0;max-width:960px}
+@media (max-width:749px){.mq-intro__box{flex-direction:column;gap:14px;padding:20px}}
+
+/* Guide de choix */
+.mq-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.mq-grid--2{grid-template-columns:repeat(2,1fr);margin-top:16px}
+@media (max-width:989px){.mq-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:564px){.mq-grid,.mq-grid--2{grid-template-columns:1fr}}
+.mq-card{background:#fff;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px;box-shadow:rgba(27,35,47,.05) 0 4px 5px 0}
+.mq-card__tag{align-self:flex-start;font-size:12px;font-weight:700;text-transform:uppercase;background:#f6dde3;color:#c62b53;border-radius:40px;padding:4px 10px}
+.mq-card p{margin:0;font-size:15px;line-height:1.5}
+.mq-card__reco{margin-top:auto;padding-top:10px;border-top:1px solid #eeeeee;font-size:14px}
+.mq-card__reco a{color:#1b232f;font-weight:600}
+
+/* Tableaux */
+.mq-table-wrap{overflow-x:auto;border-radius:16px;background:#fff;box-shadow:rgba(27,35,47,.05) 0 4px 5px 0}
+.mq-table{width:100%;border-collapse:collapse;font-size:15px;min-width:760px}
+.mq-table th{font-family:Antonio,sans-serif;text-transform:uppercase;font-weight:700;font-size:16px;text-align:left;background:#1b232f;color:#fff;padding:14px 16px}
+.mq-table td{padding:14px 16px;border-top:1px solid #eeeeee;vertical-align:middle}
+.mq-table tr:nth-child(even) td{background:#f6f5f5}
+.mq-table td.mq-num,.mq-table th.mq-num{text-align:right;white-space:nowrap}
+.mq-prod{display:flex;align-items:center;gap:12px;font-weight:600}
+.mq-prod img{width:56px;height:56px;object-fit:cover;border-radius:4px;background:#f6f5f5}
+.mq-strike{text-decoration:line-through;color:#666;font-size:13px;margin-left:4px}
+.mq-dose{display:inline-block;background:#f6dde3;color:#c62b53;font-weight:700;border-radius:40px;padding:3px 10px}
+.mq-note{margin-top:12px}
+
+/* FAQ */
+.mq-faq{max-width:860px;margin:0 auto}
+.mq-faq .mq-title{text-align:center}
+.mq-faq details{background:#fff;border-radius:4px;margin-bottom:10px;box-shadow:rgba(27,35,47,.05) 0 4px 5px 0}
+.mq-faq summary{list-style:none;cursor:pointer;padding:16px 48px 16px 20px;position:relative;font-family:Antonio,sans-serif;text-transform:uppercase;font-weight:700;font-size:18px;line-height:1.2}
+.mq-faq summary::-webkit-details-marker{display:none}
+.mq-faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-family:"Bricolage Grotesque",sans-serif;font-weight:400;font-size:22px}
+.mq-faq details[open] summary::after{content:"\2212"}
+.mq-faq details>div{padding:0 20px 18px;font-size:15px;line-height:1.55}
+.mq-faq details>div p{margin:0 0 8px}
+
+/* Guides du blog */
+.mq-blog{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:989px){.mq-blog{grid-template-columns:repeat(2,1fr)}}
+.mq-blog a{display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;color:#1b232f;text-decoration:none;box-shadow:rgba(27,35,47,.05) 0 4px 5px 0}
+.mq-blog img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.mq-blog span{display:block;padding:14px 16px 18px;font-weight:600;font-size:15px;line-height:1.35}
+.mq-blog em{display:block;font-style:normal;font-size:12px;color:#c62b53;font-weight:700;text-transform:uppercase;padding:14px 16px 0}
+
+/* Auteur et relecture */
+.mq-author{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;background:#fff;border:1px solid #eeeeee;border-radius:16px;padding:20px 24px;font-size:15px}
+.mq-author b{font-weight:700}
+.mq-placeholder{background:#ffee8a;border-radius:4px;padding:1px 6px;font-weight:600}
+
+/* Fiche produit : résumé, prix à la dose, études */
+.mq-summary{position:relative;background:#f6f5f5;border-radius:16px;padding:16px 18px;margin:14px 0 6px;font-size:15px;line-height:1.5}
+.mq-summary p{margin:0}
+.mq-summary__head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.mq-summary__head b{font-family:Antonio,sans-serif;text-transform:uppercase;font-size:18px}
+.mq-date{font-size:12px;color:#666}
+.mq-perdose{position:relative;font-size:13px;margin:8px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+.mq-perdose span{background:#f6dde3;color:#c62b53;font-weight:700;border-radius:40px;padding:3px 10px}
+.mq-two{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+@media (max-width:989px){.mq-two{grid-template-columns:1fr}}
+.mq-refs{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.mq-refs li{background:#fff;border-radius:16px;padding:16px 20px;font-size:15px;line-height:1.45}
+.mq-refs li b{font-weight:700}
+.mq-refs a{color:#c62b53;font-weight:700}
+
+/* Pastilles numérotées et légende */
+.mq-pin{position:absolute;z-index:30;top:14px;left:14px;width:30px;height:30px;border-radius:50%;background:#c62b53;color:#fff;font:700 15px/30px "Bricolage Grotesque",sans-serif;text-align:center;box-shadow:0 0 0 3px #fff,0 2px 6px rgba(27,35,47,.25);pointer-events:none}
+.mq-pin--inline{position:relative;top:auto;left:auto;display:inline-block;vertical-align:middle;margin-right:8px;width:26px;height:26px;font-size:13px;line-height:26px}
+.mq-legend{position:fixed;right:16px;bottom:16px;z-index:9999;width:290px;background:#1b232f;color:#fff;border-radius:16px;font:400 13px/1.4 "Bricolage Grotesque",sans-serif;box-shadow:0 6px 20px rgba(27,35,47,.3)}
+.mq-legend summary{list-style:none;cursor:pointer;padding:12px 16px;font-family:Antonio,sans-serif;text-transform:uppercase;font-weight:700;font-size:15px;display:flex;justify-content:space-between}
+.mq-legend summary::-webkit-details-marker{display:none}
+.mq-legend summary::after{content:"+"}
+.mq-legend[open] summary::after{content:"\2212"}
+.mq-legend ol{margin:0;padding:0 16px 14px;list-style:none;display:grid;gap:7px}
+.mq-legend li{display:flex;gap:9px;align-items:flex-start}
+.mq-legend li i{flex:0 0 20px;height:20px;border-radius:50%;background:#c62b53;font-style:normal;font-weight:700;font-size:11px;line-height:20px;text-align:center}
+.mq-legend a{color:#fff}
+@media (max-width:749px){.mq-legend{width:auto;left:16px}}

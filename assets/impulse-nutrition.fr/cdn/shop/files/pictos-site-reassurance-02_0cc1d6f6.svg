@@ -1,0 +1,18 @@
+<svg viewBox="0 0 90 74.23" xmlns="http://www.w3.org/2000/svg" data-name="Calque 1" id="Calque_1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #1b232f;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <path d="M45.07,72.69v-37.44" class="cls-1"></path>
+  <path d="M53.72,50.21l-8.72-14.97-8.72,14.97h-15.23v22.47h47.91v-22.47h-15.23Z" class="cls-1"></path>
+  <path d="M77.68,50.21h-23.96l-8.72-14.97h23.96l8.72,14.97Z" class="cls-1"></path>
+  <path d="M12.32,50.21h23.96l8.72-14.97h-23.96l-8.72,14.97Z" class="cls-1"></path>
+  <path d="M55.83,18.42c0-3.12-2.55-5.65-5.7-5.65-2.26,0-4.21,1.31-5.12,3.17-.92-1.88-2.86-3.17-5.12-3.17-3.15,0-5.7,2.52-5.7,5.65,0,1.7.76,3.21,1.95,4.25l7.72,7.13c.65.6,1.68.6,2.33,0l7.72-7.13c1.21-1.04,1.95-2.55,1.95-4.25Z" class="cls-1"></path>
+</svg>

@@ -1,0 +1,14 @@
+@import url("../../../../fonts.googleapis.com/css2_dd8bf477.css");
+
+.rating-holder {
+	--YotpoPrimaryColor: #1B232F;
+	--YotpoSecondaryColor: #1B232F;
+	--YotpoPrimaryFont:'Antonio', var(--YotpoFallbackFont);
+	--YotpoSecondaryFont:'Bricolage Grotesque', var(--YotpoFallbackFont);
+	--YotpoFallbackFont: sans-serif;
+	--YotpoLogoIconColor : var(--YotpoPrimaryColor);
+	--YotpoAvatarBackgroundColor: var(--YotpoSecondaryColor);
+	--YotpoVerifiedIconBackgroundColor: #1B232F;
+	--primary-font-family: 'Bricolage Grotesque', var(--YotpoFallbackFont)!important;
+	--secondary-font-family: 'Bricolage Grotesque', var(--YotpoFallbackFont)!important;
+}
